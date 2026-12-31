@@ -3,368 +3,441 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Phieproblox.com - Shop Cày Thuê Blox Fruits Uy Tín</title>
+  <title>Phieproblox.com - Cày Thuê Blox Fruits</title>
   <style>
     :root {
-      --bg: #0f172a;
+      --bg: #0b1120;
+      --panel: #111827;
       --card: #1e293b;
-      --card-hover: #273549;
-      --primary: #3b82f6;
-      --primary-hover: #2563eb;
-      --accent: #f59e0b;
-      --danger: #ef4444;
+      --line: #334155;
+      --blue: #3b82f6;
+      --blue-dark: #2563eb;
+      --gold: #f59e0b;
+      --red: #ef4444;
       --text: #f8fafc;
       --muted: #94a3b8;
-      --border: #334155;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 3rem; }
-    a { color: inherit; text-decoration: none; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
 
-    /* Top Bar / Header */
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
     header {
-      background: #0b1120;
-      border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
-      z-index: 100;
+      z-index: 50;
+      background: rgba(11, 17, 32, 0.95);
+      border-bottom: 1px solid var(--line);
     }
-    .nav {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 0.9rem 1rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-    }
-    .brand {
-      font-size: 1.35rem;
-      font-weight: 800;
-      letter-spacing: 0.5px;
-      color: #fff;
-    }
-    .brand span { color: var(--primary); }
-    .nav-btn {
-      background: var(--primary);
-      color: #fff;
-      padding: 0.5rem 1rem;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-    .nav-btn:hover { background: var(--primary-hover); }
 
-    /* Banner */
-    .container { max-width: 1140px; margin: 0 auto; padding: 1.25rem 1rem; }
-    .banner {
-      background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 2rem 1.5rem;
-      text-align: center;
-      margin-bottom: 1.25rem;
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 16px;
     }
-    .banner h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
-    .banner p { color: #cbd5e1; font-size: 0.95rem; max-width: 600px; margin: 0 auto 1.25rem; }
-    .banner-actions { display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap; }
-    .btn {
-      display: inline-block;
-      padding: 0.65rem 1.25rem;
+
+    .nav {
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+    }
+
+    .logo span {
+      color: var(--blue);
+    }
+
+    .nav-cta {
+      background: var(--blue);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 8px 14px;
       border-radius: 8px;
-      font-weight: 600;
+    }
+
+    .hero {
+      margin-top: 20px;
+      padding: 28px 20px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 65%);
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 1.65rem;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      color: #dbeafe;
+      max-width: 620px;
+      margin: 0 auto 18px;
       font-size: 0.95rem;
-      border: none;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
       cursor: pointer;
     }
-    .btn-amber { background: var(--accent); color: #000; }
-    .btn-outline { background: transparent; border: 1px solid #64748b; color: #fff; }
 
-    /* Marquee / Notice */
+    .btn-gold {
+      background: var(--gold);
+      color: #0b1120;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: #64748b;
+      color: #fff;
+    }
+
     .notice {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      padding: 0.75rem 1rem;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      margin-bottom: 1.75rem;
+      margin: 18px 0 24px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--gold);
+      font-size: 0.92rem;
       color: #e2e8f0;
     }
 
-    /* Section Title */
-    .section-head {
+    .section-title {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      margin-bottom: 1rem;
-      border-left: 4px solid var(--primary);
-      padding-left: 0.75rem;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
     }
-    .section-head h2 { font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.5px; }
 
-    /* Category Grid */
+    .section-title::before {
+      content: "";
+      width: 5px;
+      height: 22px;
+      border-radius: 4px;
+      background: var(--blue);
+    }
+
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: 1rem;
-      margin-bottom: 2.25rem;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
     }
+
     .card {
       background: var(--card);
-      border: 1px solid var(--border);
+      border: 1px solid var(--line);
       border-radius: 12px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.15s, border-color 0.15s;
     }
-    .card:hover { transform: translateY(-3px); border-color: var(--primary); }
-    .card-img {
-      height: 130px;
-      background: linear-gradient(135deg, #1e3a8a, #0f172a);
+
+    .thumb {
+      position: relative;
+      height: 118px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: #93c5fd;
       text-align: center;
-      padding: 1rem;
-      position: relative;
+      padding: 12px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #bfdbfe;
+      background: linear-gradient(145deg, #1e3a8a, #0f172a);
     }
-    .tag {
+
+    .badge {
       position: absolute;
       top: 10px;
       left: 10px;
-      background: var(--danger);
+      background: var(--red);
       color: #fff;
       font-size: 0.72rem;
-      font-weight: 700;
-      padding: 0.2rem 0.5rem;
-      border-radius: 4px;
-    }
-    .card-body { padding: 1rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
-    .card-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.35rem; }
-    .card-meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.85rem; }
-    .price-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem; }
-    .price { color: var(--accent); font-weight: 800; font-size: 1.05rem; }
-    .btn-buy {
-      width: 100%;
-      background: var(--primary);
-      color: #fff;
-      padding: 0.6rem;
-      border-radius: 8px;
-      border: none;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .btn-buy:hover { background: var(--primary-hover); }
-
-    /* Modal */
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.75);
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-      z-index: 999;
-    }
-    .modal-box {
-      background: var(--card);
-      border: 1px solid var(--primary);
-      border-radius: 12px;
-      max-width: 400px;
-      width: 100%;
-      padding: 1.5rem;
-      text-align: center;
-    }
-    .modal-box h
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Phieproblox.com - Shop Cày Thuê Blox Fruits Uy Tín</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --card-hover: #273549;
-      --primary: #3b82f6;
-      --primary-hover: #2563eb;
-      --accent: #f59e0b;
-      --danger: #ef4444;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --border: #334155;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 3rem; }
-    a { color: inherit; text-decoration: none; }
-
-    /* Top Bar / Header */
-    header {
-      background: #0b1120;
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .nav {
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 0.9rem 1rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-    }
-    .brand {
-      font-size: 1.35rem;
       font-weight: 800;
-      letter-spacing: 0.5px;
-      color: #fff;
-    }
-    .brand span { color: var(--primary); }
-    .nav-btn {
-      background: var(--primary);
-      color: #fff;
-      padding: 0.5rem 1rem;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-    .nav-btn:hover { background: var(--primary-hover); }
-
-    /* Banner */
-    .container { max-width: 1140px; margin: 0 auto; padding: 1.25rem 1rem; }
-    .banner {
-      background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 2rem 1.5rem;
-      text-align: center;
-      margin-bottom: 1.25rem;
-    }
-    .banner h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
-    .banner p { color: #cbd5e1; font-size: 0.95rem; max-width: 600px; margin: 0 auto 1.25rem; }
-    .banner-actions { display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap; }
-    .btn {
-      display: inline-block;
-      padding: 0.65rem 1.25rem;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      border: none;
-      cursor: pointer;
-    }
-    .btn-amber { background: var(--accent); color: #000; }
-    .btn-outline { background: transparent; border: 1px solid #64748b; color: #fff; }
-
-    /* Marquee / Notice */
-    .notice {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      padding: 0.75rem 1rem;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      margin-bottom: 1.75rem;
-      color: #e2e8f0;
+      padding: 3px 7px;
+      border-radius: 5px;
     }
 
-    /* Section Title */
-    .section-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 1rem;
-      border-left: 4px solid var(--primary);
-      padding-left: 0.75rem;
+    .badge.pro {
+      background: var(--blue);
     }
-    .section-head h2 { font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.5px; }
 
-    /* Category Grid */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: 1rem;
-      margin-bottom: 2.25rem;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
+    .card-body {
+      padding: 14px;
       display: flex;
       flex-direction: column;
-      transition: transform 0.15s, border-color 0.15s;
+      gap: 10px;
+      flex: 1;
     }
-    .card:hover { transform: translateY(-3px); border-color: var(--primary); }
-    .card-img {
-      height: 130px;
-      background: linear-gradient(135deg, #1e3a8a, #0f172a);
+
+    .card-title {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .card-desc {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .price-box {
+      margin-top: auto;
       display: flex;
       align-items: center;
-      justify-content: center;
-      font-size: 1.15rem;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .price {
+      color: var(--gold);
       font-weight: 800;
-      color: #93c5fd;
-      text-align: center;
-      padding: 1rem;
-      position: relative;
+      font-size: 1.05rem;
     }
-    .tag {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: var(--danger);
-      color: #fff;
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 0.2rem 0.5rem;
-      border-radius: 4px;
-    }
-    .card-body { padding: 1rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
-    .card-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.35rem; }
-    .card-meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.85rem; }
-    .price-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem; }
-    .price { color: var(--accent); font-weight: 800; font-size: 1.05rem; }
+
     .btn-buy {
       width: 100%;
-      background: var(--primary);
+      background: var(--blue);
       color: #fff;
-      padding: 0.6rem;
-      border-radius: 8px;
       border: none;
+      border-radius: 8px;
+      padding: 10px;
       font-weight: 700;
       cursor: pointer;
     }
-    .btn-buy:hover { background: var(--primary-hover); }
 
-    /* Modal */
-    .modal {
+    .btn-buy:hover {
+      background: var(--blue-dark);
+    }
+
+    footer {
+      margin-top: 34px;
+      padding: 20px 0 32px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .modal-backdrop {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(0,0,0,0.75);
+      z-index: 100;
+      background: rgba(0, 0, 0, 0.75);
       align-items: center;
       justify-content: center;
-      padding: 1rem;
-      z-index: 999;
+      padding: 16px;
     }
-    .modal-box {
-      background: var(--card);
-      border: 1px solid var(--primary);
-      border-radius: 12px;
-      max-width: 400px;
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
       width: 100%;
-      padding: 1.5rem;
+      max-width: 390px;
+      background: var(--card);
+      border: 1px solid var(--blue);
+      border-radius: 14px;
+      padding: 20px;
       text-align: center;
     }
-    .modal-box h
+
+    .modal h3 {
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .modal p {
+      font-size: 0.93rem;
+      color: #e2e8f0;
+      margin-bottom: 12px;
+    }
+
+    .contact-chip {
+      background: var(--bg);
+      border: 1px dashed var(--blue);
+      border-radius: 8px;
+      padding: 10px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .modal-actions .btn {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#top">PHIEP<span>ROBLOX.COM</span></a>
+      <a class="nav-cta" href="#goi-cay">Bảng Giá</a>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <h1>Shop Cày Thuê Blox Fruits</h1>
+      <p>Nhận cày Level, Carry Raid thức tỉnh, farm Mastery &amp; Beli. Chốt đơn trực tiếp qua TikTok, giao diện gọn nhẹ trên mọi thiết bị.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#goi-cay">Chọn Gói Ngay</a>
+        <a class="btn btn-ghost" href="https://www.tiktok.com/@username1536374648" target="_blank" rel="noopener">TikTok @username1536374648</a>
+      </div>
+    </section>
+
+    <div class="notice">
+      <strong>Lưu ý:</strong> Bấm <strong>Đặt Ngay</strong> ở gói mong muốn rồi nhắn tin qua TikTok <strong>@username1536374648</strong> để xác nhận lịch cày.
+    </div>
+
+    <h2 id="goi-cay" class="section-title">Dịch Vụ Blox Fruits</h2>
+
+    <section class="grid">
+      <article class="card">
+        <div class="thumb">
+          <span class="badge">HOT</span>
+          LEVEL SEA 1 → 2
+        </div>
+        <div class="card-body">
+          <div class="card-title">Cày Lên Level 700</div>
+          <div class="card-desc">Mở khóa Sea 2, dự kiến 1 ngày.</div>
+          <div class="price-box">
+            <span>Giá gói</span>
+            <span class="price">25.000đ</span>
+          </div>
+          <button class="btn-buy" type="button" onclick="openModal('Cày Lên Level 700', '25.000đ')">Đặt Ngay</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">
+          <span class="badge">HOT</span>
+          LEVEL SEA 2 → 3
+        </div>
+        <div class="card-body">
+          <div class="card-title">Cày Lên Level 1500</div>
+          <div class="card-desc">Mở khóa Sea 3, dự kiến 1–2 ngày.</div>
+          <div class="price-box">
+            <span>Giá gói</span>
+            <span class="price">45.000đ</span>
+          </div>
+          <button class="btn-buy" type="button" onclick="openModal('Cày Lên Level 1500', '45.000đ')">Đặt Ngay</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">
+          <span class="badge pro">PRO</span>
+          CARRY RAID FULL
+        </div>
+        <div class="card-body">
+          <div class="card-title">Thức Tỉnh 1 Trái</div>
+          <div class="card-desc">Đi raid chung server, hỗ trợ nhanh.</div>
+          <div class="price-box">
+            <span>Giá gói</span>
+            <span class="price">75.000đ</span>
+          </div>
+          <button class="btn-buy" type="button" onclick="openModal('Thức Tỉnh 1 Trái', '75.000đ')">Đặt Ngay</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">MASTERY &amp; BELI</div>
+        <div class="card-body">
+          <div class="card-title">300 Mastery / 5M Beli</div>
+          <div class="card-desc">Áp dụng cho trái ác quỷ hoặc kiếm.</div>
+          <div class="price-box">
+            <span>Giá gói</span>
+            <span class="price">50.000đ</span>
+          </div>
+          <button class="btn-buy" type="button" onclick="openModal('300 Mastery / 5M Beli', '50.000đ')">Đặt Ngay</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>Phieproblox.com</strong> · Liên hệ TikTok: <strong>@username1536374648</strong>
+    </div>
+  </footer>
+
+  <div id="orderModal" class="modal-backdrop" role="dialog" aria-modal="true" onclick="backdropClose(event)">
+    <div class="modal">
+      <h3>Xác Nhận Gói Cày</h3>
+      <p id="modalText"></p>
+      <div class="contact-chip">TikTok: @username1536374648</div>
+      <div class="modal-actions">
+        <a class="btn btn-gold" href="https://www.tiktok.com/@username1536374648" target="_blank" rel="noopener">Mở TikTok</a>
+        <button class="btn btn-ghost" type="button" onclick="closeModal()">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openModal(serviceName, price) {
+      document.getElementById("modalText").innerHTML =
+        "Gói: <strong>" + serviceName + "</strong><br>Giá: <strong style='color:#f59e0b'>" + price + "</strong>";
+      document.getElementById("orderModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("orderModal").classList.remove("open");
+    }
+
+    function backdropClose(event) {
+      if (event.target.id === "orderModal") {
+        closeModal();
+      }
+    }
+  </script>
+</body>
+</html>
+
